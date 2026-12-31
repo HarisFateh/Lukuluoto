@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#10294a;font:15px Arial,sans-serif}
+header{background:white;border-bottom:1px solid #dfe6ee}
+header div,main{max-width:1220px;margin:auto;padding:0 4%}
+header div,.row,.top,footer,nav,b,.legend{display:flex;align-items:center;gap:20px}
+header div{height:74px}
+b{margin-right:auto;gap:13px;font-size:21px;letter-spacing:-.8px}
+b i{width:37px;height:26px;background:linear-gradient(90deg,transparent 28%,#1257bc 28% 46%,transparent 46%),linear-gradient(transparent 37%,#1257bc 37% 63%,transparent 63%);box-shadow:0 0 0 1px #dae3ef}
+a{color:#1958ad;text-decoration:none;font-weight:600;font-size:14px}
+a:hover{text-decoration:underline}
+.top,.row,footer{justify-content:space-between}
+.top{margin:40px 0 18px;align-items:end}
+small{font:bold 11px monospace;letter-spacing:1.55px;color:#2163bf}
+h1,h2{margin:7px 0;font-size:clamp(34px,4vw,50px);letter-spacing:-.055em}
+p,footer,#years,#change{color:#576c84;line-height:1.65;font-size:14px}
+nav{gap:7px;flex-wrap:wrap;margin-bottom:22px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #d6e0ed;border-radius:8px;padding:10px 13px;cursor:pointer;max-width:100%}
+button{font-size:14px}
+button:hover,select:hover{border-color:#286acf}
+.active,nav button.active:hover{background:#115bce;color:white;border-color:#115bce}
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:20px}
+article,#catalog{padding:27px;border:1px solid #dfe7ef;border-radius:18px;background:white;min-width:0;box-shadow:0 4px 14px #153d6905}
+#indicator{margin:16px 0;width:100%;font-weight:600;font-size:16px;text-overflow:ellipsis}
+#change strong{color:#007968;background:#e1f6ef;padding:5px 8px;border-radius:6px;margin-right:8px}
+#plot svg{width:100%;display:block;touch-action:pan-y}
+#plot{margin:20px 0 8px}
+#plot text{fill:#607793;font:13px Arial}
+#range button{padding:6px 10px;margin-left:4px}
+footer{border-top:1px solid #e3eaf1;margin-top:22px;padding-top:16px;flex-wrap:wrap;gap:5px;font-size:12px}
+#atlas{position:relative;background:radial-gradient(ellipse at 60% 48%,#18477b,#0b2548 80%);color:white;display:flex;flex-direction:column;overflow:hidden}
+#atlas small{color:#9edbfc}
+#map{height:406px;width:100%;margin:auto;flex:1}
+#info{font-size:18px;line-height:1.5;margin-top:12px}
+#info strong{font-size:25px;letter-spacing:-.6px}
+#map path{stroke:#102f55;stroke-width:1;cursor:pointer}
+#map path:hover,#map .chosen{fill:#ffcc68;stroke:white}
+#atlas select{background:#163b65;border-color:#47678b;width:100%}
+.legend{gap:9px;font-size:12px;color:#bbd5ed;margin:6px 0 14px}
+.legend i{height:6px;border-radius:3px;flex:1;background:linear-gradient(90deg,#265799,#399ce3,#79e5dd)}
+#catalog{margin:24px 0}
+#catalog h2{font-size:28px}
+#list{max-height:430px;overflow:auto;margin-top:20px}
+#list button{display:grid;grid-template-columns:110px 1fr auto;width:100%;text-align:left;border:none;border-top:1px solid #e5ebf3;border-radius:0;padding:16px 5px;gap:10px}
+#list button:hover{background:#edf5ff}
+#list span{color:#2163bf}
+#list em{font-style:normal;color:#62768b}
+main{padding-bottom:30px}
+@media(max-width:850px){.grid{grid-template-columns:100%}.top,#catalog .row{display:block}.top{margin:25px 0 10px}article,#catalog{padding:17px}header div{gap:10px}header a:first-of-type{display:none}#list button{grid-template-columns:1fr auto}#list span{grid-column:1/-1}#plot text{font-size:17px}#range button{padding:6px}#years{font-size:12px}nav button{padding:8px 10px}#search{width:100%}}
