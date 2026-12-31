@@ -2,6 +2,7 @@
 
 [Explore the dashboard](https://harisfateh.github.io/FinlandInData/) · [National series](data.js) · [Regional snapshot](regions.js)
 
+![Finland dashboard showing port traffic and regional population](preview.jpg)
 Explore shipping, logistics, transport, trade, population, defence expenditure, technology, agriculture, the economy and energy. Search by indicator name or World Bank code. Each chart links to its source and exports its full series to CSV. Share an indicator using the URL after selection.
 
 ## Run locally

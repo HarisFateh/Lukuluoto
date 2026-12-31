@@ -29,7 +29,7 @@ article,#catalog{padding:27px;border:1px solid #dfe7ef;border-radius:18px;backgr
 footer{border-top:1px solid #e3eaf1;margin-top:22px;padding-top:16px;flex-wrap:wrap;gap:5px;font-size:12px}
 #atlas{position:relative;background:radial-gradient(ellipse at 60% 48%,#18477b,#0b2548 80%);color:white;display:flex;flex-direction:column;overflow:hidden}
 #atlas small{color:#9edbfc}
-#map{height:406px;width:100%;margin:auto;flex:1}
+#map{min-height:300px;height:335px;width:100%;margin:auto;flex:1}
 #info{font-size:18px;line-height:1.5;margin-top:12px}
 #info strong{font-size:25px;letter-spacing:-.6px}
 #map path{stroke:#102f55;stroke-width:1;cursor:pointer}
@@ -46,3 +46,4 @@ footer{border-top:1px solid #e3eaf1;margin-top:22px;padding-top:16px;flex-wrap:w
 #list em{font-style:normal;color:#62768b}
 main{padding-bottom:30px}
 @media(max-width:850px){.grid{grid-template-columns:100%}.top,#catalog .row{display:block}.top{margin:25px 0 10px}article,#catalog{padding:17px}header div{gap:10px}header a:first-of-type{display:none}#list button{grid-template-columns:1fr auto}#list span{grid-column:1/-1}#plot text{font-size:17px}#range button{padding:6px}#years{font-size:12px}nav button{padding:8px 10px}#search{width:100%}}
+#atlas a{white-space:nowrap}
