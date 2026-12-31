@@ -1,4 +1,4 @@
-# Finland in Data
+# <img src="lukuluoto.svg" width="42" alt=""> Lukuluoto · Finland in Data
 
 [Explore the dashboard](https://harisfateh.github.io/FinlandInData/) · [National series](data.js) · [Regional snapshot](regions.js)
 

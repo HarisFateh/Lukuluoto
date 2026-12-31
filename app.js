@@ -7,7 +7,7 @@ document.querySelectorAll('[data-label]').forEach(el=>{
   el.title=tr(el.dataset.label)
   el.setAttribute('aria-label',el.title)
 })
-document.title=tr('brand')+' · '+tr('national')
+document.title='Lukuluoto · '+tr('brand')+' · '+tr('national')
 $('search').placeholder=tr('search')
 $('lang').value=lang
 $('lang').onchange=e=>{

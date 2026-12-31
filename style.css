@@ -5,7 +5,6 @@ header div,main{max-width:1220px;margin:auto;padding:0 4%}
 header div,.row,.top,footer,nav,b,.legend{display:flex;align-items:center;gap:20px}
 header div{height:74px}
 b{margin-right:auto;gap:13px;font-size:21px;letter-spacing:-.8px}
-b i{width:37px;height:26px;background:linear-gradient(90deg,transparent 28%,#1257bc 28% 46%,transparent 46%),linear-gradient(transparent 37%,#1257bc 37% 63%,transparent 63%);box-shadow:0 0 0 1px #dae3ef}
 a{color:#1958ad;text-decoration:none;font-weight:600;font-size:14px}
 a:hover{text-decoration:underline}
 .top,.row,footer{justify-content:space-between}
@@ -81,7 +80,6 @@ header select,#theme{padding:7px 10px}
 .dark #list button:hover{background:#1d3853}
 .dark .hero{box-shadow:inset 0 0 0 1px #30516d}
 .dark .hero button[aria-pressed=true]{background:#a0f1df}
-.dark b i{background-color:white}
 .dark #change strong{color:#a7ffe5;background:#204747}
 .dark #atlas select{color:white}
 @media(max-width:850px){
@@ -97,6 +95,7 @@ header select,#theme{padding:7px 10px}
 header div{gap:7px;height:62px}
 header a{display:none}
 header b{font-size:17px;gap:7px}
-header b i{width:28px;height:19px;flex-shrink:0}
+header b img{width:30px;height:30px;flex-shrink:0}
 header select,#theme{padding:7px}
 }
+header b{font-weight:750;gap:10px;letter-spacing:-.04em}.dark header b img{filter:brightness(1.45)}
