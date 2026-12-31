@@ -47,3 +47,56 @@ footer{border-top:1px solid #e3eaf1;margin-top:22px;padding-top:16px;flex-wrap:w
 main{padding-bottom:30px}
 @media(max-width:850px){.grid{grid-template-columns:100%}.top,#catalog .row{display:block}.top{margin:25px 0 10px}article,#catalog{padding:17px}header div{gap:10px}header a:first-of-type{display:none}#list button{grid-template-columns:1fr auto}#list span{grid-column:1/-1}#plot text{font-size:17px}#range button{padding:6px}#years{font-size:12px}nav button{padding:8px 10px}#search{width:100%}}
 #atlas a{white-space:nowrap}
+header select,#theme{padding:7px 10px}
+#theme{font:20px/20px Arial;min-width:40px}
+.hero{display:grid;grid-template-columns:42% 58%;background:radial-gradient(ellipse at 68% 47%,#205361,transparent 58%),linear-gradient(125deg,#0b223d,#0b3047);color:white;margin-top:24px;border-radius:20px;overflow:hidden}
+.intro{align-self:center;padding:35px 0 35px 38px;min-width:0}
+.intro small{color:#7fe0d4;letter-spacing:2.5px}
+.intro h1{margin:14px 0 26px;font-size:clamp(34px,4vw,51px)}
+.modes{display:flex;flex-wrap:wrap;gap:6px}
+.hero button,#place{border-color:#ffffff40;background:#0e3046;color:white;font-size:13px;padding:10px}
+.hero button:hover{border-color:#91e7df}
+.hero button[aria-pressed=true]{color:#102a40;background:#a0f1df}
+#place{margin-top:16px;width:100%}
+#detail{display:grid;gap:6px;margin:26px 0 22px;font-size:14px;color:#c1d9e7;overflow-wrap:anywhere}
+#detail strong{font-size:clamp(22px,2.4vw,33px);letter-spacing:-.04em;color:white}
+.hero a{color:#99eddf}
+.scene{height:490px;position:relative;background-image:radial-gradient(#99d4db33 1px,transparent 1px);background-size:23px 23px}
+#earth{width:100%;height:calc(100% - 35px);cursor:grab;touch-action:none;filter:drop-shadow(0 13px 10px #02101966)}
+#earth:active{cursor:grabbing}
+.tools{position:absolute;right:15px;top:15px;display:grid;gap:6px}
+.tools button{width:35px;height:35px;padding:0;font:18px Arial}
+#hint{position:absolute;bottom:15px;left:8px;right:8px;text-align:center;color:#c0d7e4;font-size:12px}
+#national h2{font-size:30px}
+#national p{margin:0}
+.dark{color-scheme:dark}
+.dark body{background:#07121f;color:#e5edf8}
+.dark header,.dark article:not(#atlas),.dark #catalog,.dark button,.dark input,.dark select{background:#112338;border-color:#2d445c}
+.dark button.active{background:#1b60c6}
+.dark button:hover{border-color:#66adff}
+.dark :is(a,small,#list span){color:#89c6ff}
+.dark :is(p,footer,#years,#change,#list em){color:#b4c7db}
+.dark #plot text{fill:#adc3db}
+.dark #plot path[stroke="#dce6f0"]{stroke:#37516a}
+.dark #list button:hover{background:#1d3853}
+.dark .hero{box-shadow:inset 0 0 0 1px #30516d}
+.dark .hero button[aria-pressed=true]{background:#a0f1df}
+.dark b i{background-color:white}
+.dark #change strong{color:#a7ffe5;background:#204747}
+.dark #atlas select{color:white}
+@media(max-width:850px){
+.hero{grid-template-columns:100%;margin-top:14px}
+.intro{padding:24px 18px 0}
+.intro h1{margin:8px 0 14px}
+.modes button{font-size:12px;padding:8px}
+#detail{margin:14px 0 8px;gap:2px}
+.scene{height:420px}
+#hint{font-size:11px;bottom:8px}
+.tools{right:7px;top:4px}
+#national h2{margin-top:22px;font-size:25px}
+header div{gap:7px;height:62px}
+header a{display:none}
+header b{font-size:17px;gap:7px}
+header b i{width:28px;height:19px;flex-shrink:0}
+header select,#theme{padding:7px}
+}

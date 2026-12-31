@@ -1,26 +1,42 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Finland in Data · National indicators and regions</title>
-<link rel="stylesheet" href="style.css">
-<header><div><b><i></i>Finland in Data</b><a href="#catalog">Data catalogue</a><a href="https://github.com/HarisFateh/FinlandInData">GitHub &#8594;</a></div></header>
+<link rel="stylesheet" href="style.css?v=2">
+<body>
+<header><div><b><i></i><span data-t="brand"></span></b><a href="#catalog" data-t="catalog"></a><a href="https://github.com/HarisFateh/FinlandInData">GitHub →</a>
+<select id="lang" data-label="language"><option value="en">EN</option><option value="fi">FI</option><option value="sv">SV</option></select><button id="theme" data-label="theme"></button></div></header>
 <main>
-<section class="top"><div><small>FINLAND &nbsp; / &nbsp; NATIONAL STATISTICS</small><h1>Explore Finland</h1></div><p id="count"></p></section>
-<nav aria-label="Topics"></nav>
+<section class="hero">
+<div class="intro">
+<small data-t="country"></small><h1 data-t="hero"></h1>
+<div class="modes"><button data-t="terrain"></button><button data-t="town"></button><button data-t="port"></button></div>
+<select data-label="pick" id="place"></select>
+<div id="detail" aria-live="polite"></div>
+<a id="go" href="#national"><span data-t="national"></span> ↓</a>
+</div>
+<div class="scene">
+<canvas id="earth" tabindex="0" data-label="hint"></canvas>
+<div class="tools"><button id="plus" data-label="plus">+</button><button id="minus" data-label="minus">−</button><button id="reset" data-label="reset">↺</button><button id="spin" data-label="spin">▶︎</button></div>
+<div id="hint" data-t="hint"></div></div></section>
+<section class="top" id="national"><h2 data-t="national"></h2><p id="count"></p></section>
+<nav data-label="topics"></nav>
 <div class="grid">
 <article id="trend">
 <div class="row"><small id="topic"></small><button id="csv">↓ &nbsp; CSV</button></div>
-<select id="indicator" aria-label="Indicator"></select>
+<select id="indicator" data-label="indicator"></select>
 <h2 id="number"></h2><div id="change"></div>
 <div id="plot"></div>
 <div class="row"><span id="years"></span><div id="range"></div></div>
-<footer><a id="source">World Bank · WDI &#8594;</a> <span id="date"></span></footer>
+<footer><a id="source"><span data-t="bank"></span> · WDI →</a> <span id="date"></span></footer>
 </article>
-<article id="atlas"><small>REGIONAL POPULATION · 2021</small>
-<div id="info"></div><svg id="map" viewBox="-12 -4 342 490" aria-label="Population of Finland by region"></svg>
-<div class="legend">30k <i></i> 1.71m</div>
-<div class="row"><a style="color:white" href="regions.csv" download>CSV ↓</a><select id="region" aria-label="Region"></select></div></article></div>
-<section id="catalog"><div class="row"><h2>Data catalogue</h2><input id="search" type="search" placeholder="Search indicators or topics…" aria-label="Search indicators"></div><div id="list"></div></section>
-<p>National data · <a href="https://databank.worldbank.org/source/world-development-indicators">World Development Indicators</a>. See each indicator for definitions and providers. Lines connect reported observations, including across gaps. Changes compare consecutive available values.</p>
-<p>Regional figures · Statistics Finland via <a href="https://en.wikipedia.org/wiki/Regions_of_Finland">Regions of Finland</a> (table labelled 2021, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Historical snapshot independent of the national chart. Simplified <a href="https://www.naturalearthdata.com/">Natural Earth</a> boundaries are illustrative.</p>
+<article id="atlas"><small data-t="regional"></small>
+<div id="info"></div><svg id="map" viewBox="-12 -4 342 490" data-label="regional"></svg>
+<div class="legend">30 344 <i></i> 1 714 741</div>
+<div class="row"><a style="color:white" href="regions.csv" download>CSV ↓</a><select id="region" data-label="region"></select></div></article></div>
+<section id="catalog"><div class="row"><h2 data-t="catalog"></h2><input id="search" type="search" data-label="search"></div><div id="list"></div></section>
+<h3 data-t="sources"></h3>
+<p><a href="https://databank.worldbank.org/source/world-development-indicators"><span data-t="bank"></span> · WDI</a> — <span data-t="note"></span></p>
+<p><a href="https://en.wikipedia.org/wiki/List_of_municipalities_of_Finland" data-t="town"></a> · <a href="https://en.wikipedia.org/wiki/Regions_of_Finland" data-t="regions"></a> (Wikipedia, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) · <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0) — <span data-t="caveat"></span></p>
+<p><a href="https://www.naturalearthdata.com/">Natural Earth</a> · <a href="https://earthdata.nasa.gov/gibs">NASA GIBS / Blue Marble, MODIS, 08/2004</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain Tiles</a> · Copernicus EU-DEM (EU) · ArcticDEM (DigitalGlobe, NSF 1043681, 1559691, 1542736) · NOAA ETOPO1 · USGS GMTED2010/SRTM · <a href="https://github.com/HarisFateh/FinlandInData#data" data-t="sources"></a></p>
 </main>
-<script src="data.js"></script><script src="regions.js"></script><script src="app.js"></script></html>
+<script src="data.js"></script><script src="regions.js"></script><script src="places.js"></script><script src="i18n.js"></script><script src="app.js?v=2"></script><script src="terrain.js"></script></body></html>
